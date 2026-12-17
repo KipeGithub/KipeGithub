@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Qp. — Rizky Pratama Hibatulah, S.Kom.">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02050B"/>
+      <stop offset="48%" stop-color="#08284E"/>
+      <stop offset="100%" stop-color="#030A16"/>
+    </linearGradient>
+
+    <radialGradient id="auroraCenter" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#17C1FE" stop-opacity="0.38"/>
+      <stop offset="48%" stop-color="#0C477F" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#02050B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="qpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#D7F2FF"/>
+      <stop offset="100%" stop-color="#17C1FE"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C477F" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#17C1FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0C477F" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <filter id="glowQp" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="210"/>
+    </clipPath>
+
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .aurora-breathe { animation: breathe 6.5s ease-in-out infinite; transform-origin: 600px 105px; }
+      .dot-blink { animation: blinkDot 2.2s ease-in-out infinite; }
+      @keyframes breathe {
+        0%, 100% { transform: scale(1); opacity: 0.9; }
+        50% { transform: scale(1.14); opacity: 1; }
+      }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="210" fill="url(#footBg)"/>
+    <ellipse class="aurora-breathe" cx="600" cy="100" rx="460" ry="120" fill="url(#auroraCenter)"/>
+
+    <!-- Subtle Vertical Grid -->
+    <line x1="200" y1="0" x2="200" y2="210" stroke="#62CEFF" stroke-opacity="0.06"/>
+    <line x1="400" y1="0" x2="400" y2="210" stroke="#62CEFF" stroke-opacity="0.06"/>
+    <line x1="600" y1="0" x2="600" y2="210" stroke="#62CEFF" stroke-opacity="0.06"/>
+    <line x1="800" y1="0" x2="800" y2="210" stroke="#62CEFF" stroke-opacity="0.06"/>
+    <line x1="1000" y1="0" x2="1000" y2="210" stroke="#62CEFF" stroke-opacity="0.06"/>
+
+    <!-- Animated Cobalt-Cyan Aurora Waves -->
+    <path d="M 0 132 Q 300 92 600 128 T 1200 120" fill="none" stroke="url(#waveCyan)" stroke-width="1.6">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M 0 132 Q 300 92 600 128 T 1200 120;
+                M 0 118 Q 300 148 600 112 T 1200 136;
+                M 0 132 Q 300 92 600 128 T 1200 120"/>
+    </path>
+    <path d="M 0 148 Q 300 176 600 140 T 1200 152" fill="none" stroke="#17C1FE" stroke-opacity="0.22" stroke-width="1">
+      <animate attributeName="d" dur="9.5s" repeatCount="indefinite"
+        values="M 0 148 Q 300 176 600 140 T 1200 152;
+                M 0 158 Q 300 124 600 154 T 1200 138;
+                M 0 148 Q 300 176 600 140 T 1200 152"/>
+    </path>
+
+    <!-- Monumental Italic Qp. Centerpiece (generous clearance above signature) -->
+    <text x="588" y="102" text-anchor="middle" class="serif" font-style="italic" font-weight="700" font-size="104" fill="url(#qpGrad)" filter="url(#glowQp)">Qp</text>
+    <rect class="dot-blink" x="654" y="88" width="12" height="12" fill="#17C1FE" filter="url(#glowQp)"/>
+
+    <!-- Formal Signature Line cleanly below italic p descender -->
+    <line x1="310" y1="168" x2="430" y2="168" stroke="#17C1FE" stroke-opacity="0.48" stroke-width="1"/>
+    <text x="600" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="3.2" fill="#E3F4FF">RIZKY PRATAMA HIBATULAH · S.KOM.</text>
+    <line x1="770" y1="168" x2="890" y2="168" stroke="#17C1FE" stroke-opacity="0.48" stroke-width="1"/>
+
+    <text x="600" y="194" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="2" fill="#7AB4DF">BANDUNG, INDONESIA · FULL STACK · DATA SCIENCE · SEKPIM FEB TELKOM UNIVERSITY</text>
+
+    <!-- Crisp Frame & Cyan Corners -->
+    <rect x="0.75" y="0.75" width="1198.5" height="208.5" fill="none" stroke="#17C1FE" stroke-opacity="0.28" stroke-width="1.5"/>
+    <path d="M 1 16 L 1 1 L 16 1" fill="none" stroke="#17C1FE" stroke-width="2"/>
+    <path d="M 1184 1 L 1199 1 L 1199 16" fill="none" stroke="#17C1FE" stroke-width="2"/>
+    <path d="M 1 194 L 1 209 L 16 209" fill="none" stroke="#17C1FE" stroke-width="2"/>
+    <path d="M 1184 209 L 1199 209 L 1199 194" fill="none" stroke="#17C1FE" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 324" width="1200" height="324" role="img" aria-label="04 — 6 Official Registered HAKI Copyrights (DJKI Kemenkumham RI)">
+  <defs>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02060D"/>
+      <stop offset="48%" stop-color="#0A2B55"/>
+      <stop offset="100%" stop-color="#030D1B"/>
+    </linearGradient>
+
+    <linearGradient id="certCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4680" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#041224" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="holoSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17C1FE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#89E4FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#17C1FE" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="hClip"><rect x="0" y="0" width="1200" height="324"/></clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .holo { animation: holoSweep 5.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .v1 { animation: vp 2.4s ease-in-out infinite; }
+      .v2 { animation: vp 2.4s ease-in-out 0.4s infinite; }
+      .v3 { animation: vp 2.4s ease-in-out 0.8s infinite; }
+      .v4 { animation: vp 2.4s ease-in-out 1.2s infinite; }
+      .v5 { animation: vp 2.4s ease-in-out 1.6s infinite; }
+      .v6 { animation: vp 2.4s ease-in-out 2.0s infinite; }
+      @keyframes holoSweep {
+        0% { transform: translateX(-300px) skewX(-24deg); }
+        100% { transform: translateX(1480px) skewX(-24deg); }
+      }
+      @keyframes vp {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hClip)">
+    <rect x="0" y="0" width="1200" height="324" fill="url(#hBg)"/>
+    <rect class="holo" x="0" y="0" width="220" height="324" fill="url(#holoSheen)"/>
+
+    <!-- Header -->
+    <rect x="28" y="20" width="38" height="26" fill="#17C1FE"/>
+    <text x="47" y="38" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#03101F">04</text>
+    <text x="80" y="38" class="sans" font-size="15.5" font-weight="700" letter-spacing="1.4" fill="#F2F9FF">REGISTERED INTELLECTUAL PROPERTY · 6 OFFICIAL HAKI</text>
+    <text x="1172" y="37" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.3" fill="#7FD7FF">DJKI KEMENKUMHAM REPUBLIK INDONESIA</text>
+    <line x1="28" y1="58" x2="1172" y2="58" stroke="#17C1FE" stroke-opacity="0.24" stroke-width="1"/>
+
+    <!-- Row 1 (01, 02, 03) -->
+    <!-- 01 -->
+    <g transform="translate(28, 74)">
+      <rect x="0" y="0" width="368" height="108" fill="url(#certCard)" stroke="#17C1FE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="368" height="2.5" fill="#17C1FE"/>
+      <text x="18" y="26" class="mono" font-size="10" font-weight="700" fill="#17C1FE">HAKI // 01</text>
+      <circle class="v1" cx="348" cy="22" r="4" fill="#17C1FE"/>
+      <text x="18" y="51" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Aplikasi Data Base FEB Tel-U</text>
+      <text x="18" y="74" class="mono" font-size="11.5" font-weight="600" fill="#82D9FF">EC002023127647</text>
+      <text x="18" y="94" class="mono" font-size="10" fill="#9BC3E4">OFFICIAL DATE · 8 DEC 2023</text>
+    </g>
+
+    <!-- 02 -->
+    <g transform="translate(416, 74)">
+      <rect x="0" y="0" width="368" height="108" fill="url(#certCard)" stroke="#17C1FE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="368" height="2.5" fill="#17C1FE"/>
+      <text x="18" y="26" class="mono" font-size="10" font-weight="700" fill="#17C1FE">HAKI // 02</text>
+      <circle class="v2" cx="348" cy="22" r="4" fill="#17C1FE"/>
+      <text x="18" y="51" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Aplikasi DUPAK FEB Tel-U</text>
+      <text x="18" y="74" class="mono" font-size="11.5" font-weight="600" fill="#82D9FF">EC002023127645</text>
+      <text x="18" y="94" class="mono" font-size="10" fill="#9BC3E4">OFFICIAL DATE · 8 DEC 2023</text>
+    </g>
+
+    <!-- 03 -->
+    <g transform="translate(804, 74)">
+      <rect x="0" y="0" width="368" height="108" fill="url(#certCard)" stroke="#17C1FE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="368" height="2.5" fill="#17C1FE"/>
+      <text x="18" y="26" class="mono" font-size="10" font-weight="700" fill="#17C1FE">HAKI // 03</text>
+      <circle class="v3" cx="348" cy="22" r="4" fill="#17C1FE"/>
+      <text x="18" y="51" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Aplikasi Rekrut FEB Tel-U</text>
+      <text x="18" y="74" class="mono" font-size="11.5" font-weight="600" fill="#82D9FF">EC00202428048</text>
+      <text x="18" y="94" class="mono" font-size="10" fill="#9BC3E4">OFFICIAL DATE · 28 MAR 2024</text>
+    </g>
+
+    <!-- Row 2 (04, 05, 06) -->
+    <!-- 04 -->
+    <g transform="translate(28, 198)">
+      <rect x="0" y="0" width="368" height="108" fill="url(#certCard)" stroke="#17C1FE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="368" height="2.5" fill="#138BE0"/>
+      <text x="18" y="26" class="mono" font-size="10" font-weight="700" fill="#17C1FE">HAKI // 04</text>
+      <circle class="v4" cx="348" cy="22" r="4" fill="#17C1FE"/>
+      <text x="18" y="51" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Aplikasi Keuangan FEB Tel-U</text>
+      <text x="18" y="74" class="mono" font-size="11.5" font-weight="600" fill="#82D9FF">EC00202428047</text>
+      <text x="18" y="94" class="mono" font-size="10" fill="#9BC3E4">OFFICIAL DATE · 28 MAR 2024</text>
+    </g>
+
+    <!-- 05 -->
+    <g transform="translate(416, 198)">
+      <rect x="0" y="0" width="368" height="108" fill="url(#certCard)" stroke="#17C1FE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="368" height="2.5" fill="#138BE0"/>
+      <text x="18" y="26" class="mono" font-size="10" font-weight="700" fill="#17C1FE">HAKI // 05</text>
+      <circle class="v5" cx="348" cy="22" r="4" fill="#17C1FE"/>
+      <text x="18" y="51" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Aplikasi Penilaian DP3 FEB</text>
+      <text x="18" y="74" class="mono" font-size="11.5" font-weight="600" fill="#82D9FF">EC00202506311 · No. 000845674</text>
+      <text x="18" y="94" class="mono" font-size="10" fill="#9BC3E4">OFFICIAL DATE · 14 JAN 2025</text>
+    </g>
+
+    <!-- 06 -->
+    <g transform="translate(804, 198)">
+      <rect x="0" y="0" width="368" height="108" fill="url(#certCard)" stroke="#17C1FE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="368" height="2.5" fill="#138BE0"/>
+      <text x="18" y="26" class="mono" font-size="10" font-weight="700" fill="#17C1FE">HAKI // 06</text>
+      <circle class="v6" cx="348" cy="22" r="4" fill="#17C1FE"/>
+      <text x="18" y="51" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Aplikasi Logistik &amp; Sarpras FEB</text>
+      <text x="18" y="74" class="mono" font-size="11.5" font-weight="600" fill="#82D9FF">EC00202506310 · No. 000845673</text>
+      <text x="18" y="94" class="mono" font-size="10" fill="#9BC3E4">OFFICIAL DATE · 14 JAN 2025</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="322.5" fill="none" stroke="#17C1FE" stroke-opacity="0.28" stroke-width="1.5"/>
+  </g>
+</svg>
+

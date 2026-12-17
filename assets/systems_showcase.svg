@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 446" width="1200" height="446" role="img" aria-label="03 — Featured Production Systems (7 Live Deployments)">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02050B"/>
+      <stop offset="50%" stop-color="#072346"/>
+      <stop offset="100%" stop-color="#030D1B"/>
+    </linearGradient>
+
+    <linearGradient id="heroCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4680" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#082447" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#030E1D" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="midCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3563" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#041122" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="subCard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#092A50" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#041224" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="sweepSys" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17C1FE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#17C1FE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#17C1FE" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="sClip"><rect x="0" y="0" width="1200" height="446"/></clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sws { animation: sweepS 7s linear infinite; }
+      .live1 { animation: liveP 1.9s ease-in-out infinite; }
+      .live2 { animation: liveP 1.9s ease-in-out 0.4s infinite; }
+      .live3 { animation: liveP 1.9s ease-in-out 0.8s infinite; }
+      .live4 { animation: liveP 1.9s ease-in-out 1.2s infinite; }
+      .live5 { animation: liveP 1.9s ease-in-out 1.5s infinite; }
+      .trace-flow { stroke-dasharray: 26 240; animation: flowLine 3.6s linear infinite; }
+
+      @keyframes sweepS {
+        0% { transform: translateX(-320px) skewX(-20deg); }
+        100% { transform: translateX(1480px) skewX(-20deg); }
+      }
+      @keyframes liveP {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes flowLine {
+        from { stroke-dashoffset: 266; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#sClip)">
+    <rect x="0" y="0" width="1200" height="446" fill="url(#sBg)"/>
+    <rect class="sws" x="0" y="0" width="240" height="446" fill="url(#sweepSys)"/>
+
+    <!-- Header -->
+    <rect x="28" y="20" width="38" height="26" fill="#17C1FE"/>
+    <text x="47" y="38" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#03101F">03</text>
+    <text x="80" y="38" class="sans" font-size="15.5" font-weight="700" letter-spacing="1.4" fill="#F2F9FF">FEATURED PRODUCTION SYSTEMS · 7 LIVE DEPLOYMENTS</text>
+    <text x="1172" y="37" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.3" fill="#7FD7FF">DIRECT LINKS AVAILABLE BELOW PANEL</text>
+    <line x1="28" y1="58" x2="1172" y2="58" stroke="#17C1FE" stroke-opacity="0.24" stroke-width="1"/>
+    <line class="trace-flow" x1="28" y1="58" x2="1172" y2="58" stroke="#17C1FE" stroke-width="2"/>
+
+    <!-- ROW 1: Two Flagship Enterprise Super-Apps -->
+    <!-- Card 1: SIMSEB -->
+    <g transform="translate(28, 74)">
+      <rect x="0" y="0" width="560" height="142" fill="url(#heroCard)" stroke="#17C1FE" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="0" y="0" width="560" height="3" fill="#17C1FE"/>
+
+      <circle class="live1" cx="22" cy="24" r="4" fill="#17C1FE"/>
+      <text x="34" y="28" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#7DE0FF">LIVE · 2,500+ ACTIVE USERS</text>
+      <text x="538" y="28" text-anchor="end" class="mono" font-size="10" fill="#8AB7DB">simseb.telkomuniversity.ac.id</text>
+
+      <text x="20" y="57" class="sans" font-size="19" font-weight="800" fill="#FFFFFF">SIMSEB Telkom University</text>
+      <text x="20" y="78" class="sans" font-size="12.5" fill="#CDE8FF">Academic &amp; Student Services Super-App · Dual-DB MySQL ($this-&gt;db &amp; SEC_DB)</text>
+      <text x="20" y="97" class="sans" font-size="12" fill="#96C0E4">7-doc Independent Internship workflow, HTML5 Canvas digital sign, QR minutes &amp; Ethics.</text>
+
+      <!-- Stack Tags -->
+      <rect x="20" y="109" width="112" height="21" fill="#0B3B6E" stroke="#17C1FE" stroke-opacity="0.45"/>
+      <text x="76" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#E6F6FF">CODEIGNITER 3</text>
+      <rect x="140" y="109" width="70" height="21" fill="#072242" stroke="#17C1FE" stroke-opacity="0.35"/>
+      <text x="175" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#A9DCFF">PHP 8.1</text>
+      <rect x="218" y="109" width="110" height="21" fill="#072242" stroke="#17C1FE" stroke-opacity="0.35"/>
+      <text x="273" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#A9DCFF">MYSQL DUAL-DB</text>
+      <rect x="336" y="109" width="110" height="21" fill="#072242" stroke="#17C1FE" stroke-opacity="0.35"/>
+      <text x="391" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#A9DCFF">CANVAS &amp; QR</text>
+    </g>
+
+    <!-- Card 2: SIGAP / SDM FEB -->
+    <g transform="translate(612, 74)">
+      <rect x="0" y="0" width="560" height="142" fill="url(#heroCard)" stroke="#17C1FE" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="0" y="0" width="560" height="3" fill="#17C1FE"/>
+
+      <circle class="live2" cx="22" cy="24" r="4" fill="#17C1FE"/>
+      <text x="34" y="28" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#7DE0FF">LIVE · 6 OFFICIAL HAKI COPYRIGHTS</text>
+      <text x="538" y="28" text-anchor="end" class="mono" font-size="10" fill="#8AB7DB">sigap.telkomuniversity.ac.id</text>
+
+      <text x="20" y="57" class="sans" font-size="19" font-weight="800" fill="#FFFFFF">SIGAP / SDM FEB Suite</text>
+      <text x="20" y="78" class="sans" font-size="12.5" fill="#CDE8FF">Integrated HR, CAPEX/OPEX Finance (Ponggawa) &amp; Facilities Platform</text>
+      <text x="20" y="97" class="sans" font-size="12" fill="#96C0E4">Conflict-free room booking, Lecturer DUPAK/JAD automation, DP3 appraisal &amp; Recruitment.</text>
+
+      <rect x="20" y="109" width="112" height="21" fill="#0B3B6E" stroke="#17C1FE" stroke-opacity="0.45"/>
+      <text x="76" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#E6F6FF">CODEIGNITER 3</text>
+      <rect x="140" y="109" width="96" height="21" fill="#072242" stroke="#17C1FE" stroke-opacity="0.35"/>
+      <text x="188" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#A9DCFF">CAPEX / OPEX</text>
+      <rect x="244" y="109" width="96" height="21" fill="#072242" stroke="#17C1FE" stroke-opacity="0.35"/>
+      <text x="292" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#A9DCFF">DUPAK &amp; DP3</text>
+      <rect x="348" y="109" width="96" height="21" fill="#072242" stroke="#17C1FE" stroke-opacity="0.35"/>
+      <text x="396" y="123" text-anchor="middle" class="mono" font-size="9.5" fill="#A9DCFF">6 HAKI RI</text>
+    </g>
+
+    <!-- ROW 2: Three Specialized Systems -->
+    <!-- Card 3: Santri Score ML -->
+    <g transform="translate(28, 232)">
+      <rect x="0" y="0" width="368" height="122" fill="url(#midCard)" stroke="#17C1FE" stroke-opacity="0.32" stroke-width="1"/>
+      <circle class="live3" cx="20" cy="22" r="3.5" fill="#17C1FE"/>
+      <text x="32" y="26" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7DE0FF">ML ON WEB · RANDOM FOREST</text>
+      <text x="18" y="52" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">Santri Score &amp; ML</text>
+      <text x="18" y="72" class="sans" font-size="12" fill="#AED3F2">Web-deployed Random Forest student</text>
+      <text x="18" y="88" class="sans" font-size="12" fill="#AED3F2">classification, Tahfidz &amp; Dompdf reports.</text>
+      <text x="18" y="110" class="mono" font-size="9.5" fill="#17C1FE">PYTHON · SCIKIT-LEARN · PHP/MYSQL</text>
+    </g>
+
+    <!-- Card 4: Pisang Sentosa 88 -->
+    <g transform="translate(416, 232)">
+      <rect x="0" y="0" width="368" height="122" fill="url(#midCard)" stroke="#17C1FE" stroke-opacity="0.32" stroke-width="1"/>
+      <circle class="live4" cx="20" cy="22" r="3.5" fill="#17C1FE"/>
+      <text x="32" y="26" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7DE0FF">GEOLOCATION · GEOFENCING</text>
+      <text x="18" y="52" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">Pisang Sentosa 88 Portal</text>
+      <text x="18" y="72" class="sans" font-size="12" fill="#AED3F2">Multi-outlet attendance with HTML5 GPS</text>
+      <text x="18" y="88" class="sans" font-size="12" fill="#AED3F2">geofencing, live selfie &amp; Leaflet.js map.</text>
+      <text x="18" y="110" class="mono" font-size="9.5" fill="#17C1FE">PHP · MYSQL · LEAFLET.JS · CAMERA</text>
+    </g>
+
+    <!-- Card 5: FEB Official Portal -->
+    <g transform="translate(804, 232)">
+      <rect x="0" y="0" width="368" height="122" fill="url(#midCard)" stroke="#17C1FE" stroke-opacity="0.32" stroke-width="1"/>
+      <circle class="live5" cx="20" cy="22" r="3.5" fill="#17C1FE"/>
+      <text x="32" y="26" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7DE0FF">INSTITUTIONAL · AACSB / IABEE</text>
+      <text x="18" y="52" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">FEB Telkom Official Portal</text>
+      <text x="18" y="72" class="sans" font-size="12" fill="#AED3F2">Official digital gateway for 5 study</text>
+      <text x="18" y="88" class="sans" font-size="12" fill="#AED3F2">programs supporting international accred.</text>
+      <text x="18" y="110" class="mono" font-size="9.5" fill="#17C1FE">WORDPRESS · ELEMENTOR · CLOUDFLARE</text>
+    </g>
+
+    <!-- ROW 3: Two Commercial Travel Platforms -->
+    <g transform="translate(28, 370)">
+      <rect x="0" y="0" width="560" height="54" fill="url(#subCard)" stroke="#17C1FE" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="54" fill="#17C1FE"/>
+      <text x="18" y="24" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF">Summerscape ID <tspan class="mono" font-size="10.5" font-weight="400" fill="#7DE0FF">· Travel &amp; Holiday Experience</tspan></text>
+      <text x="18" y="42" class="mono" font-size="10" fill="#9BC3E4">WordPress CMS · Integrated WhatsApp Reservation · summerscapeid.com</text>
+    </g>
+
+    <g transform="translate(612, 370)">
+      <rect x="0" y="0" width="560" height="54" fill="url(#subCard)" stroke="#17C1FE" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="54" fill="#17C1FE"/>
+      <text x="18" y="24" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF">Nerida Trip <tspan class="mono" font-size="10.5" font-weight="400" fill="#7DE0FF">· Open-Trip &amp; Private Tour Platform</tspan></text>
+      <text x="18" y="42" class="mono" font-size="10" fill="#9BC3E4">WordPress CMS · Itinerary Catalog &amp; Inquiry Pipeline · neridatrip.com</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="444.5" fill="none" stroke="#17C1FE" stroke-opacity="0.28" stroke-width="1.5"/>
+  </g>
+</svg>
+
